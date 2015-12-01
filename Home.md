@@ -13,3 +13,5 @@ No administrative interface is in place. All changes are handled in sublime text
 When teams and matches can be added and deleted the third task is to make it connect to a league of your choice. This may require some changes to the basic logic. I don't know atm.
 
 I'm not a webdesigner so the client could need a helping hand.
+
+I'm using xcode on my macbook pro and the server also compiles on FreeBSD 10.2 release using the clang compiler. It requires boost (websocketpp dependency) and pqxx C++ driver. So it should compile on Linux as well as long as websocketpp, boost and pqxx is installed.
