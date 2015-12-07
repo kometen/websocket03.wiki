@@ -1,6 +1,6 @@
-Opening page:
+League table:
 
-https://dl.dropboxusercontent.com/u/2729115/sioux01.jpg
+![League table](https://dl.dropboxusercontent.com/u/2729115/sioux01.jpg)
 
 Start match:
 
